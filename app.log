@@ -1,0 +1,192 @@
+2026-06-20 12:44:18,329 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-20 12:44:18,329 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-20 12:44:18,495 - INFO - Chunking document text...
+2026-06-20 12:44:18,495 - INFO - Creating vector embeddings and storing in FAISS...
+2026-06-20 12:44:21,898 - ERROR - Failed during document processing: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/embedding-001 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-06-20 12:44:21,898 - ERROR - API Error returned to user: Error processing NewJoiningTrainee.pdf: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/embedding-001 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-06-20 12:47:53,751 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-20 12:47:53,752 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-20 12:47:53,913 - INFO - Chunking document text...
+2026-06-20 12:47:53,914 - INFO - Creating vector embeddings and storing in FAISS...
+2026-06-20 12:47:57,551 - ERROR - Failed during document processing: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-06-20 12:47:57,552 - ERROR - API Error returned to user: Error processing NewJoiningTrainee.pdf: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-06-20 12:50:48,944 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-20 12:50:48,945 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-20 12:50:49,099 - INFO - Chunking document text...
+2026-06-20 12:50:49,100 - INFO - Creating vector embeddings and storing in FAISS...
+2026-06-20 12:50:52,275 - INFO - Vector store updated successfully.
+2026-06-20 13:05:54,577 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-20 13:05:54,577 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-20 13:05:54,652 - INFO - Chunking document text...
+2026-06-20 13:05:54,652 - INFO - Creating vector embeddings and storing in FAISS...
+2026-06-20 13:05:55,878 - INFO - Vector store updated successfully.
+2026-06-20 13:06:31,061 - INFO - API Triggered: /query
+2026-06-20 13:06:31,061 - INFO - Received query: yes i have uploaded the document 
+today is my 3rd day in apmosys products can you tell me what should i study
+2026-06-20 13:06:35,111 - ERROR - Unexpected error during query: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-06-20 13:09:03,639 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-20 13:09:03,639 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-20 13:09:03,703 - INFO - Chunking document text...
+2026-06-20 13:09:03,703 - INFO - Creating vector embeddings and storing in FAISS...
+2026-06-20 13:09:07,815 - INFO - Vector store updated successfully.
+2026-06-20 13:09:41,119 - INFO - API Triggered: /query
+2026-06-20 13:09:41,119 - INFO - Received query: today is my third day what should i study
+2026-06-20 13:09:43,723 - INFO - Query answered successfully.
+2026-06-20 13:17:08,669 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-20 13:17:08,670 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-20 13:17:08,743 - INFO - Chunking document text...
+2026-06-20 13:17:08,744 - INFO - Creating vector embeddings and storing in FAISS...
+2026-06-20 13:17:09,889 - INFO - Vector store updated successfully.
+2026-06-20 13:17:24,764 - INFO - API Triggered: /query
+2026-06-20 13:17:24,764 - INFO - Received query: today is my first day at apmosys what should i study
+2026-06-20 13:17:31,367 - INFO - Query answered successfully.
+2026-06-20 13:17:57,085 - INFO - API Triggered: /query
+2026-06-20 13:17:57,085 - INFO - Received query: what should i study today
+2026-06-20 13:17:59,940 - INFO - Query answered successfully.
+2026-06-20 13:18:06,931 - INFO - API Triggered: /query
+2026-06-20 13:18:06,931 - INFO - Received query: Previous Context:
+User: what should i study today
+Apmosys Bot: The provided training plan lists topics for 21 days, but it doesn't specify which day "today" is. Please tell me which day of the training plan you are on, and I can tell you what topic is scheduled.
+
+Current Question: day 1
+2026-06-20 13:18:09,460 - INFO - Query answered successfully.
+2026-06-20 14:32:13,129 - INFO - API Triggered: /query
+2026-06-20 14:32:13,129 - INFO - Received query: Previous Context:
+User: day 1
+Apmosys Bot: On Day 1, you should study "Git & GitHub Fundamentals", which includes version control, repositories, commits, branches, git init, add, and commit.
+
+Current Question: sorry i am on day 2
+2026-06-20 14:32:18,529 - INFO - Query answered successfully.
+2026-06-20 14:32:30,449 - INFO - API Triggered: /query
+2026-06-20 14:32:30,449 - INFO - Received query: Previous Context:
+User: sorry i am on day 2
+Apmosys Bot: On Day 2, you should study "GitHub Workflow", which includes clone, pull, push, feature branches, and PR/MR workflow.
+
+Current Question: and what on day 3?
+2026-06-20 14:32:35,724 - INFO - Query answered successfully.
+2026-06-20 14:32:55,959 - INFO - API Triggered: /query
+2026-06-20 14:32:55,960 - INFO - Received query: Previous Context:
+User: and what on day 3?
+Apmosys Bot: On Day 3, you should study "Python Refresher Part 1", which includes data types, loops, functions, and exception handling.
+
+Current Question: can you summarize the pdf
+2026-06-20 14:33:02,759 - INFO - Query answered successfully.
+2026-06-20 17:18:36,857 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-20 17:18:36,863 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-20 17:18:36,986 - INFO - Chunking document text...
+2026-06-20 17:18:36,989 - INFO - Creating vector embeddings and storing in FAISS...
+2026-06-20 17:18:40,995 - INFO - Vector store updated successfully.
+2026-06-22 15:04:12,586 - INFO - Creating new Qdrant collection: apmosys_knowledge
+2026-06-22 15:05:21,285 - WARNING - Failed to load collection, recreating. Error: Existing Qdrant collection is configured for dense vectors with 768 dimensions. Selected embeddings are 3072-dimensional. If you want to recreate the collection, set `force_recreate` parameter to `True`.
+2026-06-22 15:06:57,555 - INFO - Dynamically detecting embedding dimension...
+2026-06-22 15:06:58,318 - INFO - Detected dimension: 3072. Creating collection 'apmosys_knowledge'...
+2026-06-22 15:15:23,311 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-22 15:15:23,312 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-22 15:15:23,406 - INFO - Chunking document text...
+2026-06-22 15:15:23,407 - INFO - Creating vector embeddings and storing in Qdrant...
+2026-06-22 15:15:24,614 - INFO - Initializing BM25 retriever for Hybrid Search...
+2026-06-22 15:15:24,615 - INFO - Vector store and Keyword cache updated successfully.
+2026-06-22 15:15:43,430 - INFO - API Triggered: /query for session default_session
+2026-06-22 15:15:43,431 - INFO - Received query: hi good morning for session: default_session
+2026-06-22 15:15:48,218 - INFO - Agent answered successfully.
+2026-06-22 15:17:55,435 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-22 15:17:55,436 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-22 15:17:55,468 - INFO - Chunking document text...
+2026-06-22 15:17:55,468 - INFO - Creating vector embeddings and storing in Qdrant...
+2026-06-22 15:17:59,487 - INFO - Initializing BM25 retriever for Hybrid Search...
+2026-06-22 15:17:59,487 - INFO - Vector store and Keyword cache updated successfully.
+2026-06-22 15:18:10,579 - INFO - API Triggered: /query for session e7af1bf8-9eea-41ca-bcd4-0fc184d0832e
+2026-06-22 15:18:10,579 - INFO - Received query: hi am on day 1 what to do for session: e7af1bf8-9eea-41ca-bcd4-0fc184d0832e
+2026-06-22 15:18:19,019 - INFO - Agent answered successfully.
+2026-06-22 15:20:27,702 - INFO - API Triggered: /query for session test
+2026-06-22 15:20:27,703 - INFO - Received query: hello for session: test
+2026-06-22 15:20:32,788 - INFO - Agent answered successfully.
+2026-06-22 15:25:08,738 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-22 15:25:08,740 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-22 15:25:08,836 - INFO - Chunking document text...
+2026-06-22 15:25:08,836 - INFO - Creating vector embeddings and storing in Qdrant...
+2026-06-22 15:25:12,956 - INFO - Initializing BM25 retriever for Hybrid Search...
+2026-06-22 15:25:12,957 - INFO - Vector store and Keyword cache updated successfully.
+2026-06-22 15:25:20,418 - INFO - API Triggered: /query for session e415c802-eafe-421a-a7fc-1c28eb839b13
+2026-06-22 15:25:20,418 - INFO - Received query: i am on day 1 what To study for session: e415c802-eafe-421a-a7fc-1c28eb839b13
+2026-06-22 15:25:31,461 - INFO - Agent answered successfully.
+2026-06-22 15:25:52,286 - INFO - API Triggered: /query for session e415c802-eafe-421a-a7fc-1c28eb839b13
+2026-06-22 15:25:52,286 - INFO - Received query: https://python.datalumina.com/libraries-apis/working-with-data what does this site contain for session: e415c802-eafe-421a-a7fc-1c28eb839b13
+2026-06-22 15:26:08,645 - INFO - Agent answered successfully.
+2026-06-22 15:27:01,779 - INFO - API Triggered: /query for session e415c802-eafe-421a-a7fc-1c28eb839b13
+2026-06-22 15:27:01,780 - INFO - Received query: https://www.themintmagazine.com/featured/the-ten-most-read-articles-in-2023/?gad_source=1&gad_campaignid=20912636867&gbraid=0AAAAAC-Dblb_x5lWLlL0BY7IgGjHiIZls&gclid=CjwKCAjwuuPRBhAnEiwA2Ji8enObjByzvDDZjCnkxlnRbGcoEt1Ipkr67mSRNpVPXDHNCCZY6y2ywBoCpncQAvD_BwE 
+summarize the site for session: e415c802-eafe-421a-a7fc-1c28eb839b13
+2026-06-22 15:27:26,916 - INFO - Agent answered successfully.
+2026-06-22 15:30:46,178 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-22 15:30:46,179 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-22 15:30:46,271 - INFO - Chunking document text...
+2026-06-22 15:30:46,272 - INFO - Creating vector embeddings and storing in Qdrant...
+2026-06-22 15:30:50,341 - INFO - Initializing BM25 retriever for Hybrid Search...
+2026-06-22 15:30:50,342 - INFO - Vector store and Keyword cache updated successfully.
+2026-06-22 15:31:18,685 - INFO - API Triggered: /query for session 67ad1f3d-e4f1-4991-8eb7-4e26a240893c
+2026-06-22 15:31:18,685 - INFO - Received query: what should i study today its my day 3 for session: 67ad1f3d-e4f1-4991-8eb7-4e26a240893c
+2026-06-22 15:31:26,868 - INFO - Agent answered successfully.
+2026-06-22 15:31:47,339 - INFO - API Triggered: /query for session 67ad1f3d-e4f1-4991-8eb7-4e26a240893c
+2026-06-22 15:31:47,339 - INFO - Received query: https://www.themintmagazine.com/featured/the-ten-most-read-articles-in-2023/?gad_source=1&gad_campaignid=20912636867&gbraid=0AAAAAC-Dblb_x5lWLlL0BY7IgGjHiIZls&gclid=CjwKCAjwuuPRBhAnEiwA2Ji8enObjByzvDDZjCnkxlnRbGcoEt1Ipkr67mSRNpVPXDHNCCZY6y2ywBoCpncQAvD_BwE
+summarize this site for session: 67ad1f3d-e4f1-4991-8eb7-4e26a240893c
+2026-06-22 15:32:00,861 - INFO - Agent answered successfully.
+2026-06-22 15:40:12,986 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-22 15:40:12,986 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-22 15:40:13,021 - INFO - Chunking document text...
+2026-06-22 15:40:13,021 - INFO - Creating vector embeddings and storing in Qdrant...
+2026-06-22 15:40:17,176 - INFO - Initializing BM25 retriever for Hybrid Search...
+2026-06-22 15:40:17,177 - INFO - Vector store and Keyword cache updated successfully.
+2026-06-22 15:40:41,787 - INFO - API Triggered: /query for session f9c38232-d71c-49d8-a030-08b6897339be
+2026-06-22 15:40:41,787 - INFO - Received query: i am on day 2 what should i study for session: f9c38232-d71c-49d8-a030-08b6897339be
+2026-06-22 15:40:47,574 - INFO - Agent answered successfully.
+2026-06-22 15:43:30,806 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-22 15:43:30,807 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-22 15:43:30,900 - INFO - Chunking document text...
+2026-06-22 15:43:30,900 - INFO - Creating vector embeddings and storing in Qdrant...
+2026-06-22 15:43:35,478 - INFO - Initializing BM25 retriever for Hybrid Search...
+2026-06-22 15:43:35,480 - INFO - Vector store and Keyword cache updated successfully.
+2026-06-22 15:43:48,770 - INFO - API Triggered: /query for session a1e6790f-a9fb-450a-945b-a74fa66eaa25, reranker=ON
+2026-06-22 15:43:48,770 - INFO - Reranker is ENABLED
+2026-06-22 15:43:48,770 - INFO - Received query: what should I study on day 1? for session: a1e6790f-a9fb-450a-945b-a74fa66eaa25
+2026-06-22 15:43:59,897 - INFO - Agent answered successfully.
+2026-06-22 15:44:12,219 - INFO - API Triggered: /query for session a1e6790f-a9fb-450a-945b-a74fa66eaa25, reranker=OFF
+2026-06-22 15:44:12,219 - INFO - Reranker is DISABLED
+2026-06-22 15:44:12,219 - INFO - Received query: what should I study on day 1? for session: a1e6790f-a9fb-450a-945b-a74fa66eaa25
+2026-06-22 15:44:18,358 - INFO - Agent answered successfully.
+2026-06-22 15:49:09,515 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-22 15:49:09,516 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-22 15:49:09,698 - INFO - Chunking document text...
+2026-06-22 15:49:09,698 - INFO - Creating vector embeddings and storing in Qdrant...
+2026-06-22 15:49:12,786 - INFO - Initializing BM25 retriever for Hybrid Search...
+2026-06-22 15:49:12,787 - INFO - Vector store and Keyword cache updated successfully.
+2026-06-22 15:49:15,453 - INFO - API Triggered: /query for session f8a13ffa-a0ec-454c-a043-88f89a2bac1b, reranker=ON
+2026-06-22 15:49:15,454 - INFO - Reranker is ENABLED
+2026-06-22 15:49:15,454 - INFO - Received query: what should i study on day 1?" for session: f8a13ffa-a0ec-454c-a043-88f89a2bac1b
+2026-06-22 15:49:30,576 - INFO - Agent answered successfully.
+2026-06-22 15:50:04,385 - INFO - API Triggered: /query for session f8a13ffa-a0ec-454c-a043-88f89a2bac1b, reranker=OFF
+2026-06-22 15:50:04,385 - INFO - Reranker is DISABLED
+2026-06-22 15:50:04,385 - INFO - Received query: what should i study on day 1?" for session: f8a13ffa-a0ec-454c-a043-88f89a2bac1b
+2026-06-22 15:50:42,437 - ERROR - Error during agent execution: Error calling model 'gemini-2.5-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 17.67617749s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '17s'}]}}
+2026-06-29 14:14:58,922 - WARNING - Dimension mismatch or error: Existing Qdrant collection is configured for dense vectors with 3072 dimensions. Selected embeddings are 384-dimensional. If you want to recreate the collection, set `force_recreate` parameter to `True`.. Recreating collection...
+2026-06-29 14:14:58,923 - INFO - Dynamically detecting embedding dimension...
+2026-06-29 14:14:58,934 - INFO - Detected dimension: 384. Creating collection 'apmosys_knowledge'...
+2026-06-29 14:21:02,944 - INFO - API Triggered: /upload with file deeplearning.pdf
+2026-06-29 14:21:02,975 - INFO - Started processing file: deeplearning.pdf
+2026-06-29 14:21:07,293 - INFO - Chunking document text...
+2026-06-29 14:21:07,305 - INFO - Creating vector embeddings and storing in Qdrant...
+2026-06-29 14:21:35,716 - INFO - Initializing BM25 retriever for Hybrid Search...
+2026-06-29 14:21:35,768 - INFO - Vector store and Keyword cache updated successfully.
+2026-06-29 14:21:43,747 - INFO - API Triggered: /query for session eb13d46c-4d83-4283-b226-bcf204016c06, reranker=ON
+2026-06-29 14:21:43,747 - INFO - Reranker is ENABLED
+2026-06-29 14:21:43,747 - INFO - Received query: summarize in 2 lines for session: eb13d46c-4d83-4283-b226-bcf204016c06
+2026-06-29 14:21:43,939 - ERROR - Error during agent execution: Error code: 400 - {'error': {'message': 'The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-06-29 14:24:02,318 - INFO - API Triggered: /upload with file NewJoiningTrainee.pdf
+2026-06-29 14:24:02,318 - INFO - Started processing file: NewJoiningTrainee.pdf
+2026-06-29 14:24:02,419 - INFO - Chunking document text...
+2026-06-29 14:24:02,420 - INFO - Creating vector embeddings and storing in Qdrant...
+2026-06-29 14:24:02,484 - INFO - Initializing BM25 retriever for Hybrid Search...
+2026-06-29 14:24:02,485 - INFO - Vector store and Keyword cache updated successfully.
+2026-06-29 14:24:09,505 - INFO - API Triggered: /query for session 3b4a4935-2709-42aa-9911-ace78cb8c330, reranker=ON
+2026-06-29 14:24:09,506 - INFO - Reranker is ENABLED
+2026-06-29 14:24:09,506 - INFO - Received query: what to do in day 1 for session: 3b4a4935-2709-42aa-9911-ace78cb8c330
+2026-06-29 14:24:43,837 - INFO - Agent answered successfully.
